@@ -67,7 +67,7 @@ const Navbar = () => {
         <div className={drop} style={delay(0)}>
           <a href="#home" className="group flex items-center gap-3 shrink-0">
             <img
-              src="/images/blue-legends-logo.jpg"
+              src={`${import.meta.env.BASE_URL}images/blue-legends-logo.jpg`}
               alt="أكاديمية Blue Legends للسباحة"
               className="h-11 w-11 rounded-xl object-cover ring-2 ring-cyan-400/50 shadow-lg transition-transform duration-500 group-hover:scale-110"
             />

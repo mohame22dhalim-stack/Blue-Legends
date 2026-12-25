@@ -63,7 +63,7 @@ const Footer = () => {
         <div className="md:col-span-5">
           <a href="#home" className="group inline-flex items-center gap-3.5">
             <img
-              src="/images/blue-legends-logo.jpg"
+              src={`${import.meta.env.BASE_URL}images/blue-legends-logo.jpg`}
               alt="أكاديمية Blue Legends للسباحة"
               className="h-14 w-14 rounded-2xl object-cover ring-2 ring-cyan-400/45 shadow-lg transition duration-300 group-hover:scale-105"
             />

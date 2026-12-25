@@ -166,7 +166,7 @@ export const COACHES = [
     experience: "Manager",
     specialty: "السباحة التنافسية، التأهيل والعلاج المائي",
     initials: "MH",
-    image: "/images/coach-mohamed-halim.jpg",
+    image: `${import.meta.env.BASE_URL}images/coach-mohamed-halim.jpg`,
     gradient: "from-cyan-500 to-blue-700",
     dir: "rtl",
     bioPoints: [

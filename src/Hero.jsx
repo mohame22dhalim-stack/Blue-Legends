@@ -66,7 +66,7 @@ const Hero = () => {
             <div className="relative z-10 flex flex-1 flex-col items-center justify-center px-6 pt-28 pb-16 text-center text-slate-950">
                 <div className={`mb-5 ${rise}`} style={delay(0)}>
                     <img
-                        src="/images/blue-legends-logo.jpg"
+                        src={`${import.meta.env.BASE_URL}images/blue-legends-logo.jpg`}
                         alt="شعار أكاديمية Blue Legends للسباحة"
                         className="animate-float-slow h-28 w-28 sm:h-32 sm:w-32 rounded-3xl object-cover ring-4 ring-cyan-400/50 shadow-[0_0_50px_rgba(34,211,238,0.45)]"
                     />
