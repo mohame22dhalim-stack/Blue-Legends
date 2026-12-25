@@ -24,6 +24,9 @@ import kidsImg4 from "../assets/p4.jpeg";
 import kidsImg5 from "../assets/p5.jpeg";
 import kidsImg6 from "../assets/p6.jpeg";
 import kidsImg7 from "../assets/p7.jpeg";
+import coachLobnaImg from "../assets/WhatsApp Image 2026-12-23 at 7.38.32 PM.jpeg";
+import coachZakariaImg from "../assets/WhatsApp Image 2026-12-23 at 7.39.55 PM.jpeg";
+import coachYoussefImg from "../assets/WhatsApp Image 2026-12-23 at 7.48.08 PM.jpeg";
 
 export const ACADEMY_WHATSAPP = "201014850947";
 
@@ -195,7 +198,7 @@ export const COACHES = [
     experience: "خبرة 4 سنوات في مجال السباحة",
     specialty: "تطوير الأداء الفني وتدريب جميع الفئات العمرية",
     initials: "LE",
-    image: "/src/assets/WhatsApp Image 2026-12-23 at 7.38.32 PM.jpeg",
+    image: coachLobnaImg,
     gradient: "from-sky-400 to-teal-600",
     dir: "rtl",
     bioPoints: [
@@ -212,7 +215,7 @@ export const COACHES = [
     experience: "خبرة في الأكاديميات الرياضية ونادي حدائق الأهرام",
     specialty: "تعليم الإنقاذ، وتدريب الأطفال والرضع",
     initials: "ZM",
-    image: "/src/assets/WhatsApp Image 2026-12-23 at 7.39.55 PM.jpeg",
+    image: coachZakariaImg,
     gradient: "from-blue-500 to-indigo-700",
     dir: "rtl",
     bioPoints: [
@@ -227,7 +230,7 @@ export const COACHES = [
     experience: "خبرة في الأكاديميات الخاصة بالسباحة",
     specialty: "تعليم الأطفال والإنقاذ المائي",
     initials: "YA",
-    image: "/src/assets/WhatsApp Image 2026-12-23 at 7.48.08 PM.jpeg",
+    image: coachYoussefImg,
     gradient: "from-cyan-500 to-blue-700",
     dir: "rtl",
     bioPoints: [
