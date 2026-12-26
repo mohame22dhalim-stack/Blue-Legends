@@ -31,7 +31,6 @@ const LatestCollection = () => {
               key={item._id}
               image={item.image}
               name={item.name}
-              price={item.price}
             />
           ))}
         </div>

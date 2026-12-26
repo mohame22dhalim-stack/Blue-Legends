@@ -1,8 +1,4 @@
-import { useContext } from "react";
-import { ShopContext } from "../context/shopContextDef";
-
-const ProductItem = ({ image, name, price }) => {
-  const { currency } = useContext(ShopContext);
+const ProductItem = ({ image, name }) => {
   const imgSrc = Array.isArray(image) ? image[0] : image;
 
   return (
@@ -15,11 +11,8 @@ const ProductItem = ({ image, name, price }) => {
           loading="lazy"
         />
       </div>
-      <p className="pt-3.5 pb-1 text-sm font-bold text-white line-clamp-1">
+      <p className="pt-3.5 pb-1 text-center text-sm sm:text-base font-bold text-white">
         {name}
-      </p>
-      <p className="text-sm font-black text-cyan-300">
-        {price} <span className="text-xs font-semibold text-slate-400">{currency}</span>
       </p>
     </div>
   );

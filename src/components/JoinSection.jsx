@@ -63,11 +63,6 @@ const JoinSection = ({ selectedProgram, onSelectProgram }) => {
                 <h3 className="text-2xl font-black text-white">{plan.name}</h3>
                 <p className="mt-2 text-sm text-slate-300">{plan.description}</p>
 
-                <div className="mt-6 flex items-baseline gap-2">
-                  <span className="text-4xl font-black text-cyan-300">{plan.price}</span>
-                  <span className="text-xs font-semibold text-slate-400">{plan.period}</span>
-                </div>
-
                 <ul className="mt-6 flex-1 space-y-3 border-t border-white/10 pt-6">
                   {plan.features.map((f) => (
                     <li key={f} className="flex items-start gap-2.5 text-sm text-slate-200">
